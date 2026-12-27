@@ -28,6 +28,8 @@ jobs:
         run: |
           mkdir -p ~/.buildozer/android/platform
           cp -r $ANDROID_HOME ~/.buildozer/android/platform/android-sdk
+          mkdir -p ~/.buildozer/android/platform/android-sdk/tools
+          cp -r ~/.buildozer/android/platform/android-sdk/cmdline-tools/latest/* ~/.buildozer/android/platform/android-sdk/tools/
 
       - name: Install Buildozer
         run: |
